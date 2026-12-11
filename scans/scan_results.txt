@@ -1,0 +1,22 @@
+# Nmap 7.991 scan initiated Fri Dec 11 16:50:38 2026 as: /usr/lib/nmap/nmap -sS -oA /~/<USER>/raw-scans/syn_scan X.X.X.X/24
+Nmap scan report for X.X.X.X
+Host is up (0.013s latency).
+Not shown: 997 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+53/tcp  open  domain
+135/tcp open  msrpc
+445/tcp open  microsoft-ds
+MAC Address: XX:XX:XX:XX:XX:XX (redacted)
+
+Nmap scan report for X.X.X.X
+Host is up (0.0014s latency).
+All 1000 scanned ports on X.X.X.X are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: XX:XX:XX:XX:XX:XX (redacted)
+
+Nmap scan report for X.X.X.X
+Host is up.
+All 1000 scanned ports on X.X.X.X are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+# Nmap done at Fri Dec 11 16:54:10 2026 -- 256 IP addresses (3 hosts up) scanned in 212.25 seconds
